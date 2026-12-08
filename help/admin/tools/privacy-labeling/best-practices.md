@@ -107,7 +107,7 @@ Usa questa tabella per determinare i tipi di ID che userai durante l’invio del
 
 >[!NOTE]
 >
->Le proprietà distinguono sempre tra maiuscole e minuscole. Le eVars distinguono tra maiuscole e minuscole per impostazione predefinita, ma non possono essere configurate nell’Assistenza clienti di Adobe affinché distinguano tra maiuscole e minuscole. Se possiedi un’eVar che distingue tra maiuscole e minuscole e che contiene un ID, è tua responsabilità usare la maiuscola/minuscola, in base al caso, quando invii una richiesta di Privacy dei dati, in modo che l’uso della maiuscola/minuscola nella richiesta corrisponda all’uso della maiuscola/minuscola negli hit contenenti questi ID.
+>Le proprietà distinguono sempre tra maiuscole e minuscole. Per impostazione predefinita, le eVar non sono soggette a distinzione maiuscole/minuscole, ma possono essere configurate con distinzione maiuscole/minuscole tramite l’Assistenza clienti di Adobe. Se possiedi un’eVar con distinzione maiuscole/minuscole e che contiene un ID, è tua responsabilità usare la maiuscola/minuscola, in base al caso, quando invii una richiesta di Privacy dei dati, in modo che l’uso della maiuscola/minuscola nella richiesta corrisponda agli hit contenenti questi ID.
 
 Le etichette di cancellazione DEL-DEVICE e DEL-PERSON devono essere usate con moderazione. Quando applicati a una variabile che non contiene un ID usata come parte della richiesta di Privacy dei dati, i conteggi (metriche) nei rapporti cronologici di Analytics cambieranno quasi sempre.
 
