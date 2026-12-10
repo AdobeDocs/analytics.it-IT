@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Data quality
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0ba418a49e6a226540e0791f0138027566022d6f
+source-git-commit: 49d506c48f136a15587f0576edf7bd4032034722
 workflow-type: tm+mt
-source-wordcount: '759'
-ht-degree: 47%
+source-wordcount: '1058'
+ht-degree: 35%
 ---
 # Rimozione dei bot in Adobe Analytics
 
@@ -49,6 +49,22 @@ I metodi di filtro dei bot standard e personalizzati sono supportati in **[!UICO
 | Regole bot personalizzate | Puoi definire e aggiungere regole bot personalizzate in base agli agenti utente, agli indirizzi IP o agli intervalli IP. |
 
 Per ulteriori dettagli, consulta [Comprendere e configurare le regole bot](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md).
+
+## Utilizzare il punteggio bot di Edge Network {#edge-bot-score}
+
+Se invii dati ad Adobe Analytics tramite Adobe Experience Platform Edge Network, puoi anche utilizzare il [rilevamento bot dello stream di dati](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection). Il rilevamento di bot Datastream aggiunge un punteggio bot da `0` a `1` a ogni evento, dove `0` significa che l&#39;evento non è considerato traffico da bot. A seconda della configurazione dello stream di dati, il punteggio può includere valori decimali che riflettono quanto Edge Network sia sicuro che un evento provenga da un bot.
+
+I dati di Analytics inviati tramite Edge Network passano attraverso entrambi i sistemi: il rilevamento bot per lo stream di dati aggiunge il punteggio bot, quindi Analytics applica le [regole bot](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md) della suite di rapporti. Le regole bot di Analytics non utilizzano il punteggio bot, pertanto il punteggio non rimuove dati dal reporting da solo. Poiché le regole bot di Analytics rimuovono già gli hit corrispondenti, il punteggio bot è più utile per il traffico che tali regole non rilevano, ad esempio per gli eventi contrassegnati dal rilevamento basato su segnale o dalle regole di rilevamento bot dello stream di dati. Per utilizzare il punteggio bot nei rapporti:
+
+1. Creare una [regola di elaborazione](/help/admin/tools/manage-rs/edit-settings/general/processing-rules/pr-overview.md) che copia la variabile di dati di contesto `a.x.botdetection.score` in un eVar. Il punteggio arriva come questa variabile di dati di contesto perché `botDetection.score` non è uno dei [campi XDM mappati automaticamente da Analytics](/help/implement/aep-edge/xdm-var-mapping.md).
+1. Nelle [impostazioni](/help/admin/tools/manage-rs/edit-settings/conversion-var-admin/conversion-var-admin.md) dell&#39;eVar, impostare **[!UICONTROL Expire After]** su **[!UICONTROL Hit]** in modo che ogni punteggio si applichi solo all&#39;evento da cui proviene.
+1. [Crea un segmento](/help/components/segmentation/segmentation-workflow/seg-build.md) che esclude i valori di punteggio bot che consideri traffico da bot. Applica il segmento ai tuoi progetti Analysis Workspace oppure utilizzalo in una [suite di rapporti virtuale](/help/components/vrs/vrs-about.md) per rimuovere tale traffico da tutti i rapporti.
+
+>[!TIP]
+>
+>I valori di eVar sono testo, pertanto i segmenti non possono confrontare numericamente i punteggi dei bot. Utilizzare gli operatori di testo, ad esempio **[!UICONTROL equals]** `1` o **[!UICONTROL starts with]** `0.9`.
+
+Per creare un report anche sul nome del bot o della regola corrispondente, mappare `a.x.botdetection.name` a un secondo eVar.
 
 ## Utilizzare una combinazione di strumenti Adobe
 
