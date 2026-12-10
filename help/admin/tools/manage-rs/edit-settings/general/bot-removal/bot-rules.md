@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Data collection
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
+source-git-commit: 3212b6e570278c2c9143306303cf9e949bc2fd52
 workflow-type: tm+mt
-source-wordcount: 1654
-ht-degree: 65%
-
+source-wordcount: '1686'
+ht-degree: 64%
 ---
-
 # Comprendere e configurare le regole bot
 
 Le regole bot consentono di rimuovere il traffico dalla suite di rapporti generato da spider e bot noti. La rimozione del traffico da bot può fornire una misurazione più precisa dell’attività degli utenti sul sito web.
@@ -49,7 +47,7 @@ I dati sul traffico generato dai bot vengono memorizzati in un archivio separato
 
 >[!NOTE]
 >
->Adobe Experience Platform Edge Network fornisce un [servizio di rilevamento bot](https://experienceleague.adobe.com/docs/experience-platform/datastreams/bot-detection.html?lang=it) che etichetta gli hit identificati come provenienti da bot. Il processo di rilevamento dei bot utilizzato in Adobe Analytics è separato e non fa riferimento al punteggio dei bot incluso nei dati in arrivo tramite Edge Network. Tuttavia, i due sistemi utilizzano lo stesso elenco di bot IAB.
+>Adobe Experience Platform Edge Network fornisce un [servizio di rilevamento bot](https://experienceleague.adobe.com/it/docs/experience-platform/datastreams/bot-detection) separato che aggiunge un punteggio bot ai dati inviati tramite Edge Network. I dati di Analytics inviati tramite Edge Network passano attraverso entrambi i sistemi, ma le regole bot di Analytics non utilizzano il punteggio bot. Entrambi i sistemi possono utilizzare l’elenco di bot IAB, ma i loro risultati possono differire perché il rilevamento bot per lo stream di dati supporta anche le proprie regole e il rilevamento basato su segnali. Per utilizzare il punteggio bot nei rapporti di Analytics, vedi [Utilizzare il punteggio bot di Edge Network](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-removal.md#edge-bot-score).
 
 ## Aggiornare o caricare le regole bot
 
@@ -60,7 +58,7 @@ I dati sul traffico generato dai bot vengono memorizzati in un archivio separato
 
 >[!BEGINSHADEBOX]
 
-Consulta ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Configurare le regole bot](https://experienceleague.adobe.com/it/docs/analytics-learn/tutorials/administration/manage-report-suites/configure-bot-rules-in-analytics){target="_blank"} per un video dimostrativo.
+Consulta ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Configurare le regole bot](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/administration/manage-report-suites/configure-bot-rules-in-analytics){target="_blank"} per un video dimostrativo.
 
 >[!ENDSHADEBOX]
 
@@ -69,21 +67,21 @@ Per aggiornare o caricare le regole bot:
 
 1. Passa a **[!UICONTROL Analytics]** > **[!UICONTROL Admin]** > **[!UICONTROL Report Suites]**.
 
-1. Seleziona la suite di rapporti in cui desideri aggiornare le regole bot, quindi seleziona **[!UICONTROL Edit Settings]** > **[!UICONTROL General]** > **[!UICONTROL Bot Rules]**.
+1. Select la suite di rapporti in cui desideri aggiornare le regole bot, quindi seleziona **[!UICONTROL Edit Settings]** > **[!UICONTROL General]** > **[!UICONTROL Bot Rules]**.
 
 1. Utilizza una delle seguenti opzioni per aggiornare o caricare le regole bot per la suite di rapporti:
 
-   * Seleziona [!UICONTROL **Abilita regole di filtro bot IAB**] per rimuovere i bot dall&#39;elenco internazionale Spiders e Bots di IAB (International Advertising Bureau) per rimuovere il traffico da bot.
+   * Select [!UICONTROL **Abilita le regole di filtro bot IAB**] per rimuovere i bot dall&#39;elenco internazionale Spiders e Bots di IAB (International Advertising Bureau) per rimuovere il traffico da bot.
 
      È consigliabile selezionare almeno questa opzione.
 
      Per ulteriori informazioni, consulta la sezione seguente, [Regole IAB standard](#standard-iab-bot-rules).
 
-   * Seleziona [!UICONTROL **Aggiungi regola**] per definire e aggiungere regole bot personalizzate basate su agenti utente, indirizzi IP o intervalli IP.
+   * Select [!UICONTROL **Aggiungi regola**] per definire e aggiungere regole bot personalizzate basate su agenti utente, indirizzi IP o intervalli IP.
 
      Per ulteriori informazioni, consulta la sezione seguente, [Regole bot personalizzate](#custom-bot-rules).
 
-   * Accanto all&#39;area [!UICONTROL **Seleziona file bot CSV da importare**], selezionare [!UICONTROL **Scegli file**], quindi selezionare il file CSV che definisce le regole bot.
+   * Accanto all&#39;area [!UICONTROL **File Select CSV Bot da importare**], selezionare [!UICONTROL **Scegli file**], quindi selezionare il file CSV che definisce le regole bot.
 
      Per ulteriori informazioni, consulta la sezione seguente, [Caricare regole bot](#upload-bot-rules).
 
@@ -173,11 +171,11 @@ Per importare in blocco le regole bot, puoi caricare un file CSV che le definisc
 
    * **Corrispondenza intervallo IP**: definisci un intervallo di indirizzi IP utilizzando le colonne Inizio IP e Fine IP. I caratteri jolly possono essere utilizzati per rilevare intervalli IP, ad esempio `10.10.10.*` a `10.10.20.*`. Regola di corrispondenza, Inclusione agente ed Esclusione agente devono essere vuoti.
 
-1. Nella pagina Regole bot di Report Suite Manager, accanto all&#39;area [!UICONTROL **Seleziona file bot CSV da importare**], seleziona [!UICONTROL **Scegli file**], quindi seleziona il file CSV che definisce le regole bot da importare.
+1. Nella pagina Regole bot di Report Suite Manager, accanto al file Bot CSV di [!UICONTROL **Select da importare**], seleziona [!UICONTROL **Scegli file**], quindi seleziona il file CSV che definisce le regole bot da importare.
 
-1. (Facoltativo) Selezionare la casella di controllo **[!UICONTROL Overwrite existing rules]** per eliminare tutte le regole esistenti e sostituirle con le regole definite nel file di caricamento.
+1. (Facoltativo) Select la casella di controllo **[!UICONTROL Overwrite existing rules]** per eliminare tutte le regole esistenti e sostituirle con le regole definite nel file di caricamento.
 
-1. Selezionare [!UICONTROL **Importa file**].
+1. [!UICONTROL **Importa file**] di Select.
 
 1. Nell&#39;area [!UICONTROL **Set di regole**], controlla le regole importate.
 
@@ -189,9 +187,9 @@ Per esportare tutte le regole definite nell’interfaccia utente in formato CSV:
 
 1. Passa a **[!UICONTROL Analytics]** > **[!UICONTROL Admin]** > **[!UICONTROL Report Suites]**.
 
-1. Seleziona la suite di rapporti che contiene le regole bot da esportare, quindi seleziona **[!UICONTROL Edit Settings]** > **[!UICONTROL General]** > **[!UICONTROL Bot Rules]**.
+1. Select la suite di rapporti che contiene le regole bot da esportare, quindi seleziona **[!UICONTROL Edit Settings]** > **[!UICONTROL General]** > **[!UICONTROL Bot Rules]**.
 
-1. Seleziona **[!UICONTROL Export Bot Rules]**, quindi salva il file CSV nel file system.
+1. Select **[!UICONTROL Export Bot Rules]**, quindi salvare il file CSV nel file system.
 
 ## Impatto delle regole bot sulla raccolta dei dati {#section_F01A3130E7A04A9993371CF26F6586F2}
 
