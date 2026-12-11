@@ -42,11 +42,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 2700
+source-wordcount: '2700'
 ht-degree: 35%
-
 ---
-
 # Panoramica dei pannelli
 
 Un [!UICONTROL panel] è una raccolta di tabelle e visualizzazioni. Puoi accedere ai pannelli dall’icona in alto a sinistra in Workspace o da un [pannello vuoto](/help/analyze/analysis-workspace/c-panels/blank-panel.md). I pannelli sono utili per organizzare i progetti in base a specifici periodi di tempo, suite di rapporti o casi di utilizzo di analisi.
@@ -62,7 +60,7 @@ In Analysis Workspace sono disponibili i seguenti tipi di pannello per [!UICONTR
 | [Analytics for Target](a4t-panel.md) | Analizza le attività ed esperienze Target in Analysis Workspace. |
 | [A forma libera](freeform-panel.md) | Esegui confronti illimitati e raggruppamenti, quindi aggiungi visualizzazioni per raccontare una storia ricca di dati. |
 | [Pubblico medio per minuto del file multimediale](average-minute-audience-panel.md) | Analizza il pubblico medio per minuto di una parte del contenuto specifico o in un periodo di tempo personalizzato. |
-| [Visualizzatori simultanei di contenuti multimediali](media-concurrent-viewers.md) | Analizza i visualizzatori simultanei nel tempo, con dettagli sui picchi di concorrenza e con la possibilità di suddividerli e confrontarli. |
+| [Visualizzatori simultanei di contenuti multimediali](media-concurrent-viewers.md) | Analizza i visualizzatori simultanei nel tempo, con dettagli sui picchi di concorrenza e con la possibilità di raggrupparli e confrontarli. |
 | [Tempo trascorso su contenuti multimediali](/help/analyze/analysis-workspace/c-panels/media-playback-time-spent.md) | L’analisi del tempo di riproduzione trascorso consente di comprendere dove si è verificato il picco di concorrenza o dove si è verificato il calo. |
 | [Elemento successivo o precedente](next-previous.md) | Mostra le pagine successive o precedenti a cui si accede. |
 | [Quick Insights](quickinsight.md) | Crea rapidamente una tabella a forma libera e una relativa visualizzazione per analizzare e individuare più rapidamente le informazioni. |
@@ -203,7 +201,7 @@ L’illustrazione seguente mostra le diverse varianti di segmenti o raggruppamen
 
 Per aggiungere o sostituire segmenti o raggruppamenti (rapidi):
 
-1. Seleziona uno o più componenti nella barra Componenti. Utilizza ⇧+![Seleziona](/help/assets/icons/Select.svg) o ^+![Seleziona](/help/assets/icons/Select.svg) per selezionare più di un componente.
+1. Select uno o più componenti dalla barra Componenti. Utilizza ⇧+![Select](/help/assets/icons/Select.svg) o ^+![Select](/help/assets/icons/Select.svg) per selezionare più di un componente.
 1. Trascina la selezione nella zona di rilascio, con l&#39;etichetta **[!UICONTROL _Rilascia un componente per filtrare o suddividere i dati_]** ❶, oppure su un componente esistente già posizionato nelle vicinanze della zona di rilascio.
 1. Sono disponibili due opzioni quando si visualizza ![Aggiungi](/help/assets/icons/Add.svg) **[!UICONTROL Add (press "shift" to create dropdown)]** o ![Scambia](/help/assets/icons/Switch.svg) **[!UICONTROL Replace (press "shift" to add to dropdown)]**:
 
@@ -264,14 +262,14 @@ Per qualsiasi componente di metrica, segmento o intervallo di date che rilasci *
 
 Per qualsiasi componente *dimension* a cui viene rilasciato **mentre si tiene** ⇧, viene creato un menu a discesa dei segmenti. Questo menu a discesa ti consente di filtrare il pannello in base agli elementi disponibili per gli elementi dimensione eliminati (menu a discesa [static](#static) segmento) o per il componente dimensione (menu a discesa [dynamic](#dynamic) segmento). Per configurare esplicitamente il menu a discesa per filtrare un pannello utilizzando i segmenti:
 
-* Seleziona ![Raggruppamento](/help/assets/icons/Breakdown.svg) e seleziona ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Segment]** | **[!UICONTROL Filters the data in the panel]** dal menu di scelta rapida per il componente ❾.
+* Select ![Raggruppamento](/help/assets/icons/Breakdown.svg) e selezionare ![Filtro](/help/assets/icons/Filter.svg) **[!UICONTROL Segment]** | **[!UICONTROL Filters the data in the panel]** dal menu di scelta rapida per il componente ❾.
 
 
-#### Raggruppamento di un pannello
+#### Raggruppamento dei dati di un pannello
 
 Per qualsiasi componente *dimension* a cui viene rilasciato **mentre si tiene** ⇧, viene creato un menu a discesa dei segmenti. Puoi configurare il menu a discesa per suddividere il pannello in base agli elementi disponibili per gli elementi dimensionali eliminati (menu a discesa con raggruppamento [statico](#static)) o per il componente dimensione (menu a discesa con raggruppamento [dinamico](#dynamic)). Per configurare esplicitamente il menu a discesa in modo da suddividere un pannello utilizzando le suddivisioni:
 
-* Seleziona ![Filtro](/help/assets/icons/Filter.svg) e ![Raggruppamento](/help/assets/icons/Breakdown.svg) **[!UICONTROL Breakdown]** | **[!UICONTROL Breaks down the data in the panel]** dal menu di scelta rapida per il componente ❾.
+* Filtro ![Filtro](/help/assets/icons/Filter.svg) di Select e selezione ![Raggruppamento](/help/assets/icons/Breakdown.svg) **[!UICONTROL Breakdown]** | **[!UICONTROL Breaks down the data in the panel]** dal menu di scelta rapida per il componente ❾.
 
 >[!IMPORTANT]
 >
@@ -302,17 +300,17 @@ Puoi gestire i componenti nella zona di rilascio come segue:
 
 | Operazioni da eseguire nella zona di rilascio del pannello... | Come fare... |
 |---|---|
-| Per rimuovere un segmento o un segmento rapido. | Selezionare ![CrossSize300](/help/assets/icons/CrossSize300.svg) all&#39;interno del componente. |
-| Per rimuovere un elemento selezionato da un menu a discesa. | Selezionare ![CrossSize100](/help/assets/icons/CrossSize100.svg) nell&#39;elemento. |
-| Per rimuovere tutti gli elementi selezionati da un menu a discesa. | Selezionare ![CrossSize200](/help/assets/icons/CrossSize200.svg) nel menu a discesa. |
+| Per rimuovere un segmento o un segmento rapido. | Select ![CrossSize300](/help/assets/icons/CrossSize300.svg) nel componente. |
+| Per rimuovere un elemento selezionato da un menu a discesa. | Select ![CrossSize100](/help/assets/icons/CrossSize100.svg) nell&#39;elemento. |
+| Per rimuovere tutti gli elementi selezionati da un menu a discesa. | Select ![CrossSize200](/help/assets/icons/CrossSize200.svg) nel menu a discesa. |
 | Per modificare l&#39;etichetta di qualsiasi componente. | Passa il puntatore sull&#39;etichetta del componente e seleziona ![Modifica](/help/assets/icons/Edit.svg). |
 | Per eliminare l&#39;etichetta di qualsiasi componente. | Passa il puntatore del mouse sull&#39;etichetta del componente, quindi seleziona **[!UICONTROL Delete label]** dal menu di scelta rapida del componente. |
-| Per eliminare il componente dalla zona di rilascio. | Selezionare **[!UICONTROL Delete drop-down]** dal menu di scelta rapida del componente. |
+| Per eliminare il componente dalla zona di rilascio. | Select **[!UICONTROL Delete drop-down]** dal menu di scelta rapida del componente. |
 | Per ottenere informazioni su un segmento o un segmento rapido. | Passa il puntatore del mouse all&#39;interno del componente e seleziona ![Informazioni](/help/assets/icons/Info.svg) per aprire il dizionario dati con le informazioni sul componente. |
 | Per ottenere informazioni sul componente che definisce un menu a discesa. | Passa il puntatore del mouse all&#39;interno del menu a discesa e seleziona ![InfoOutline](/help/assets/icons/InfoOutline.svg) per aprire il dizionario dati con le informazioni sul componente. |
 | Per modificare un segmento rapido. | Passa il mouse all&#39;interno del segmento rapido e seleziona ![Modifica](/help/assets/icons/Edit.svg). Vedi [Segmenti rapidi](/help/components/segmentation/segmentation-workflow/seg-quick.md) per ulteriori dettagli. |
-| Per richiedere una selezione per un menu a discesa. | Selezionare **[!UICONTROL Require selection]** dal menu di scelta rapida del componente. |
-| Per non consentire filtri per un menu a discesa. | Selezionare **[!UICONTROL Allow no filter]** dal menu di scelta rapida del componente. |
+| Per richiedere una selezione per un menu a discesa. | Select **[!UICONTROL Require selection]** dal menu di scelta rapida del componente. |
+| Per non consentire filtri per un menu a discesa. | Select **[!UICONTROL Allow no filter]** dal menu di scelta rapida del componente. |
 | Per ripristinare tutti i componenti e cancellare tutte le selezioni dei menu a discesa. | Seleziona **[!UICONTROL Reset all]**. |
 
 

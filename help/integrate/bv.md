@@ -156,16 +156,16 @@ Per aprire le impostazioni di Adobe Brand Visibility per la suite di rapporti:
 
 1. Accedi ad Adobe Analytics.
 1. Passa a **[!UICONTROL Admin]** > **[!UICONTROL Report Suites]**.
-1. Seleziona la suite di rapporti che desideri connettere.
+1. Select la suite di rapporti che desideri connettere.
 1. Seleziona **[!UICONTROL Edit Settings]**.
 1. Dal menu di scelta rapida, selezionare **[!UICONTROL Adobe Brand Visibility]**.
 
 Per eseguire il provisioning del connettore:
 
-1. Selezionare **Provisioning Connettore dati di Adobe Brand Visibility**.
+1. Select **Provisioning di Connettore dati Adobe Brand Visibility**.
 1. Rivedi le dimensioni e la metrica che verranno aggiunte a questa suite di rapporti (elencate in [Come funziona](#how-it-works)).
-1. In **Seleziona sito Adobe Brand Visibility** scegliere il sito da connettere a questa suite di rapporti. Una volta connesso, i dati di riepilogo del sito vengono sincronizzati con questa suite di rapporti ogni ora.
-1. Selezionare **Abilita**.
+1. In **Sito Adobe Brand Visibility Select** scegliere il sito da connettere a questa suite di rapporti. Una volta connesso, i dati di riepilogo del sito vengono sincronizzati con questa suite di rapporti ogni ora.
+1. Select **Abilita**.
 
    Una volta abilitate, queste variabili non possono essere rimosse da questa suite di rapporti. Abilitando il connettore si avvia una retrocompilazione di 90 giorni, importando gli ultimi 90 giorni di dati Adobe Brand Visibility in questa suite di rapporti.
 
@@ -182,9 +182,9 @@ Dopo aver attivato il connettore, attendi il tempo necessario per il completamen
 Per disattivare il connettore:
 
 1. Vai a **Suite di rapporti di → per amministratori → Modifica impostazioni → Adobe Brand Visibility**.
-1. Selezionare **Deprovisioning Connettore Dati Adobe Brand Visibility**.
+1. Select **Deprovisioning Connettore Dati Di Adobe Brand Visibility**.
 1. Conferma che il sito Adobe Brand Visibility elencato sia quello che intendi disconnettere.
-1. Seleziona **Disattiva**.
+1. Select **Disabilita**.
 1. Conferma l’avviso da confermare.
 
 Se desideri solo sospendere temporaneamente la generazione dei rapporti, non disabilitare il connettore. Contatta il team del tuo account Adobe per discutere le opzioni per mettere in pausa il reporting prima di disabilitarlo.

@@ -17,11 +17,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: d4db20e3498d54162806b3fdef0b34f45c93a6ff
 workflow-type: tm+mt
-source-wordcount: 248
+source-wordcount: '248'
 ht-degree: 38%
-
 ---
-
 # Creare un rapporto per una richiesta Data Warehouse
 
 Durante la creazione di una richiesta di Data Warehouse, sono disponibili varie opzioni di configurazione. Le informazioni seguenti descrivono come creare un rapporto per la richiesta.

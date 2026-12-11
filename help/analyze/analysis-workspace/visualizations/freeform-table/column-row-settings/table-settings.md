@@ -86,7 +86,7 @@ Quando si selezionano uno o più elementi dimensionali (prima colonna) o una o p
 | **[!UICONTROL Create hyperlink]** | Crea un collegamento ipertestuale per l&#39;elemento. Vedi [Collegamenti ipertestuali per le dimensioni in una tabella a forma libera](../freeform-table-hyperlinks.md) |
 | **[!UICONTROL Edit hyperlink]** | Modificare un collegamento ipertestuale per l&#39;elemento. Vedi [Collegamenti ipertestuali per le dimensioni in una tabella a forma libera](../freeform-table-hyperlinks.md) |
 | **[!UICONTROL Remove hyperlink]** | Rimuove un collegamento ipertestuale per l&#39;elemento. Vedi [Collegamenti ipertestuali per le dimensioni in una tabella a forma libera](../freeform-table-hyperlinks.md) |
-| **[!UICONTROL Breakdown]** | Suddividi l’elemento dimensione. Selezionare dall&#39;elenco di **[!UICONTROL Dimensions]**, **[!UICONTROL Metrics]**, **[!UICONTROL Filters]** o **[!UICONTROL Date ranges]**. Ricerca alternativa per un componente, utilizzando *Ricerca*. |
+| **[!UICONTROL Breakdown]** | Suddividi l’elemento dimensione. Select dall&#39;elenco di **[!UICONTROL Dimensions]**, **[!UICONTROL Metrics]**, **[!UICONTROL Filters]** o **[!UICONTROL Date ranges]**. Ricerca alternativa per un componente, utilizzando *Ricerca*. |
 | **[!UICONTROL Delete selected]** | Elimina le righe (elementi) selezionate. |
 | **[!UICONTROL Trend selection]** | Crea una visualizzazione con grafico a linee di tendenza per la selezione. |
 | **[!UICONTROL Display only selected rows]** | Visualizza solo le righe selezionate nella visualizzazione. |

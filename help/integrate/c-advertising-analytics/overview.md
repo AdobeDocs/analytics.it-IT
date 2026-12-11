@@ -43,11 +43,9 @@ topic_v2:
     internal-label: Optimization
 source-git-commit: 7d733a6375f6c6009563bc53f5a3ff090dbc48ed
 workflow-type: tm+mt
-source-wordcount: 1027
+source-wordcount: '1027'
 ht-degree: 75%
-
 ---
-
 # Advertising Analytics
 
 Advertising Analytics ti consente di visualizzare tutti i tuoi dati di ricerca a pagamento Google Ads e Microsoft Advertising in Adobe Analytics. In precedenza, qualsiasi dato di Google Ads o Microsoft Advertising doveva essere visualizzato in Adobe Advertising o nelle rispettive interfacce pubblicitarie. Ora è possibile ottenere dati su impression, clic e costi direttamente dai motori di ricerca e dalle istanze AMO ID (Istanze di clic).
@@ -75,7 +73,7 @@ Questa integrazione è destinata ai seguenti tipi di pubblico:
 
 Analytics dispone di due autorizzazioni che vengono concesse automaticamente agli amministratori di Analytics. Gli amministratori possono quindi scegliere di concedere queste autorizzazioni agli utenti non amministratori.
 
-| Autorizzazione | Definizione | Concedere l&#39;autorizzazione se si è connessi ad Adobe CX Enterprise |
+| Autorizzazione | Definizione | Concedi l’autorizzazione se hai effettuato l’accesso a Adobe CX Enterprise |
 | --- | --- | --- |
 | Gestione di Advertising Analytics | Consente agli utenti di configurare, modificare e visualizzare gli account per annunci e di ricerca. | Accedi a [adminconsole.adobe.com](https://adminconsole.adobe.com) > [!UICONTROL Products] > [!UICONTROL Adobe Analytics] > [!UICONTROL Product Profile] > scheda [!UICONTROL Permissions] > [!UICONTROL Analytics Tools] > [!UICONTROL Advertising Analytics Management] |
 | Configurazione di Advertising Analytics | Consente agli utenti di configurare suite di rapporti su cui effettuare il provisioning per Advertising Analytics. | Accedi a [adminconsole.adobe.com](https://adminconsole.adobe.com) > [!UICONTROL Products] > [!UICONTROL Adobe Analytics] > [!UICONTROL Product Profile] > scheda [!UICONTROL Permissions] > [!UICONTROL Analytics Tools] > [!UICONTROL Advertising Analytics Configuration] |

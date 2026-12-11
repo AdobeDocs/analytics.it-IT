@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Troubleshooting
 source-git-commit: 33bb8dc51fa1e0365fbf2b4ef10fd0f044f5e368
 workflow-type: tm+mt
-source-wordcount: 1439
+source-wordcount: '1439'
 ht-degree: 46%
-
 ---
-
 # Risoluzione dei problemi e procedure consigliate per Report Builder
 
 {{legacy-arb}}
@@ -75,7 +73,7 @@ I seguenti fattori possono aumentare la complessità delle richieste e rallentar
   | Impostazione | Prestazioni più rapide | Prestazioni più lente |
   |--- |--- |--- |
   | Raggruppamenti e ordine dei raggruppamenti | Pochi | Molti |
-  |  | Esempio: in caso di raggruppamento da A a Z, il numero di elementi per A deve sempre essere minore del numero di elementi per Z, in caso contrario il tempo di richiesta può aumentare notevolmente. |  |
+  |  | Esempio: in caso di raggruppamento di A per Z, il numero di elementi per A deve sempre essere minore del numero di elementi per Z, in caso contrario il tempo di richiesta può aumentare notevolmente. |  |
   | Intervallo date | Intervallo piccolo | Intervallo ampio |
   | Filtro | Filtro specifico | Filtri più popolari |
   | Granularity (Granularità) | Aggregata | Oraria<ul><li>Giornaliero</li><li>Settimanale</li><li>Mensile</li><li>Trimestrale</li><li>Annuale</li></ul> |
@@ -116,5 +114,5 @@ Questa sezione include un elenco di esempi di messaggi di errore che possono ver
 Per registrare le richieste a scopo di risoluzione dei problemi, nel componente aggiuntivo legacy di Report Builder:
 
 1. Seleziona **[!UICONTROL Options]**
-1. Selezionare **[!UICONTROL Log report builder request to local file (for troubleshooting)]**.<br/>Le richieste sono archiviate in un file locale con data di contrassegno in una directory **[!UICONTROL ReportBuilderLogs]** all&#39;interno della cartella **[!UICONTROL Documents]**.
+1. Le richieste di Select **[!UICONTROL Log report builder request to local file (for troubleshooting)]**.<br/>sono archiviate in un file locale contrassegnato con data in una directory **[!UICONTROL ReportBuilderLogs]** all&#39;interno della cartella **[!UICONTROL Documents]**.
 

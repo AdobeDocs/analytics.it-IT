@@ -55,7 +55,7 @@ Il reporting in tempo reale visualizza il traffico della pagina web e classifica
 
 1. Nella parte sinistra della pagina, in **[!UICONTROL Templates]**, selezionare [!UICONTROL **Modelli Adobe**].
 
-1. Selezionare [!UICONTROL **Coinvolgimento**] > **[!UICONTROL Real-Time]**.
+1. Select [!UICONTROL **Coinvolgimento**] > **[!UICONTROL Real-Time]**.
 
 ## Informazioni sul reporting in tempo reale
 

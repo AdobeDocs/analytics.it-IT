@@ -39,7 +39,7 @@ ht-degree: 9%
 ---
 # Eseguire l’analisi dei contributi
 
-L’[analisi dei contributi](/help/analyze/analysis-workspace/c-anomaly-detection/anomaly-detection.md#contribution-analysis) è un potente processo di machine learning progettato per individuare i fattori che contribuiscono a un’anomalia osservata in Adobe Analytics. Questa funzione è utile per individuare aree di interesse o opportunità per ulteriore analisi, in modo molto più rapido di quanto sarebbe altrimenti possibile.
+L’[analisi dei contributi](/help/analyze/analysis-workspace/c-anomaly-detection/anomaly-detection.md#contribution-analysis) è un potente processo di machine learning progettato per individuare i fattori che contribuiscono a un’anomalia osservata in Adobe Analytics. Questa funzione è utile per individuare aree di interesse o opportunità per ulteriori analisi, in modo molto più rapido di quanto sarebbe altrimenti possibile.
 
 >[!NOTE]
 >
@@ -54,7 +54,7 @@ I passaggi per eseguire Analisi contributi sono i seguenti:
    1. In una visualizzazione Linee, basata su una tabella a forma libera con granularità giornaliera, seleziona un punto dati di anomalia. Dal popup, selezionare **[!UICONTROL Analyze]**.
    1. In una tabella a forma libera con granularità giornaliera selezionare **[!UICONTROL Run contribution analysis]** dal menu di scelta rapida su qualsiasi riga. Puoi anche eseguire l’analisi su righe in cui non sono visualizzate anomalie.
    1. In una tabella a forma libera con granularità giornaliera, su una riga che indica un’anomalia:
-      1. Selezionare l&#39;indicatore ◥.
+      1. Select l&#39;indicatore ◥.
       1. Dalla finestra di dialogo ![Avviso](/help/assets/icons/Alert.svg) **[!UICONTROL Anomaly detected]**, seleziona **[!UICONTROL Open Contribution Analysis]**.
 
 
@@ -77,7 +77,7 @@ I passaggi per eseguire Analisi contributi sono i seguenti:
    * Visualizzazione [riga](/help/analyze/analysis-workspace/visualizations/line.md) con tendenze mensili.
    * Una **[!UICONTROL Top Items]** [tabella a forma libera](/help/analyze/analysis-workspace/visualizations/freeform-table/freeform-table.md) che visualizza gli elementi principali che contribuiscono a questa anomalia, ordinati per [Punteggio contributo](/help/analyze/analysis-workspace/c-anomaly-detection/anomaly-detection.md#contribution-analysis). Le colonne aggiuntive mostrano la metrica in questione e una metrica **[!UICONTROL Unique Visitors]** per fornire contesto.
 
-   * La **[!UICONTROL Generated Segments (Top Item Clusters)]** [tabella a forma libera](/help/analyze/analysis-workspace/visualizations/freeform-table/freeform-table.md) identifica le associazioni di elementi principali in base al punteggio contributo, alle occorrenze di anomalie e alla percentuale complessiva che ha contribuito alla metrica anomala. Questa associazione viene quindi acquisita come segmento di pubblico (segmento di contributo 1, segmento di contributo 2, ecc.). Seleziona ![Info](/help/assets/icons/Info.svg) per visualizzare la definizione del segmento, compresi gli elementi principali di cui i segmenti sono costituiti:
+   * La **[!UICONTROL Generated Segments (Top Item Clusters)]** [tabella a forma libera](/help/analyze/analysis-workspace/visualizations/freeform-table/freeform-table.md) identifica le associazioni di elementi principali in base al punteggio contributo, alle occorrenze di anomalie e alla percentuale complessiva che ha contribuito alla metrica anomala. Questa associazione viene quindi acquisita come segmento di pubblico (segmento di contributo 1, segmento di contributo 2, ecc.). Select ![Info](/help/assets/icons/Info.svg) per visualizzare la definizione del segmento, inclusi gli elementi principali di cui i segmenti sono costituiti:
 
 
 1. Poiché l’analisi dei contributi fa ora parte di Analysis Workspace, puoi sfruttare alcune delle sue funzioni da un menu di scelta rapida di una tabella a forma libera per rendere l’analisi ancora più significativa, ad esempio:
@@ -101,9 +101,9 @@ Per gestire la dimensione esclusa:
 
 * Trascinare le dimensioni indesiderate nel pannello **[!UICONTROL Excluded Dimensions]**, quindi salvare l&#39;elenco facendo clic su **[!UICONTROL Set as Default]**.
 
-* Seleziona **[!UICONTROL Clear All]** per ricominciare.
+* Select **[!UICONTROL Clear All]** per ricominciare.
 
-* Seleziona ![Dimensioni](/help/assets/icons/Dimensions.svg) per visualizzare un menu di scelta rapida e utilizza ![Dimensioni incrociate400](/help/assets/icons/CrossSize400.svg) per rimuovere dall&#39;elenco tutte le dimensioni escluse selezionate.
+* Select ![Dimensions](/help/assets/icons/Dimensions.svg) per visualizzare un menu di scelta rapida e utilizzare ![CrossSize400](/help/assets/icons/CrossSize400.svg) per rimuovere qualsiasi dimensione esclusa selezionata dall&#39;elenco.
 
   ![](assets/excluded-dimensions-list.png)
 
