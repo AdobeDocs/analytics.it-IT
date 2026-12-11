@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Reporting
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 2542
+source-wordcount: '2542'
 ht-degree: 92%
-
 ---
-
 # Creare una scorecard per dispositivi mobili {#create-a-mobile-scorecard}
 
 >[!CONTEXTUALHELP]
@@ -47,7 +45,7 @@ Le informazioni riportate di seguito spiegano ai curatori di dati di Adobe Analy
 
 >[!BEGINSHADEBOX]
 
-Per un video dimostrativo, consulta ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Generatore di scorecard per dispositivi mobili](https://experienceleague.adobe.com/it/docs/analytics-learn/tutorials/additional-tools/analytics-dashboards/adobe-analytics-dashboards-scorecard-builder){target="_blank"}.
+Per un video dimostrativo, consulta ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Generatore di scorecard per dispositivi mobili](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/additional-tools/analytics-dashboards/adobe-analytics-dashboards-scorecard-builder){target="_blank"}.
 
 >[!ENDSHADEBOX]
 
@@ -152,7 +150,7 @@ L’impostazione è *attiva* per impostazione predefinita. Se non desideri visua
 
 >[!BEGINSHADEBOX]
 
-Consulta ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Visualizzazioni](https://experienceleague.adobe.com/it/docs/analytics-learn/tutorials/additional-tools/analytics-dashboards/visualizations-for-mobile-scorecards){target="_blank"} per un video dimostrativo.
+Consulta ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Visualizzazioni](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/additional-tools/analytics-dashboards/visualizations-for-mobile-scorecards){target="_blank"} per un video dimostrativo.
 
 >[!ENDSHADEBOX]
 
@@ -228,7 +226,7 @@ Le diapositive di dettaglio personalizzate consentono di essere ancora più mira
 
 >[!BEGINSHADEBOX]
 
-Per un video dimostrativo, guarda ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Visualizzazioni dei dettagli personalizzate.](https://experienceleague.adobe.com/it/docs/analytics-learn/tutorials/additional-tools/analytics-dashboards/create-custom-detail-views){target="_blank"}.
+Per un video dimostrativo, guarda ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Visualizzazioni dei dettagli personalizzate.](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/additional-tools/analytics-dashboards/create-custom-detail-views){target="_blank"}.
 
 >[!ENDSHADEBOX]
 
@@ -270,7 +268,7 @@ Ad esempio, se ti concentri sul traffico web, la metrica più importante potrebb
 
 >[!BEGINSHADEBOX]
 
-Consulta ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Creare storie di dati](https://experienceleague.adobe.com/it/docs/analytics-learn/tutorials/additional-tools/analytics-dashboards/data-stories-for-analytics-dashboards){target="_blank"} per un video dimostrativo.
+Consulta ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Creare storie di dati](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/additional-tools/analytics-dashboards/data-stories-for-analytics-dashboards){target="_blank"} per un video dimostrativo.
 
 >[!ENDSHADEBOX]
 

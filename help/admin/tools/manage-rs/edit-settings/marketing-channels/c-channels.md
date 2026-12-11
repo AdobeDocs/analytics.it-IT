@@ -29,11 +29,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 723
+source-wordcount: '723'
 ht-degree: 100%
-
 ---
-
 # Gestire i canali di marketing
 
 >[!NOTE]

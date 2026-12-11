@@ -22,18 +22,16 @@ topic_v2:
     internal-label: Administration
 source-git-commit: c2ae876122715b4fa6367326dc23479dd9648021
 workflow-type: tm+mt
-source-wordcount: 394
+source-wordcount: '394'
 ht-degree: 63%
-
 ---
-
 # Eseguire la migrazione degli account utente di Analytics per Adobe ID
 
 Eseguire la migrazione dal sistema legacy di gestione utenti di Analytics all’Admin Console.
 
 >[!NOTE]
 >
->Se un amministratore che non ha eseguito l&#39;accesso a CX Enterprise tenta di accedere allo strumento di migrazione degli ID utente, viene reindirizzato alla pagina di accesso di CX Enterprise.
+>Se un amministratore che non ha effettuato l’accesso a CX Enterprise tenta di accedere allo strumento di migrazione degli ID utente, viene reindirizzato alla pagina di accesso di CX Enterprise.
 
 1. Passa a **[!UICONTROL Analytics]** > **[!UICONTROL Admin]** > **[!UICONTROL User ID Migration]**.
 
@@ -76,11 +74,11 @@ Informazioni utente delinea gli utenti dell’organizzazione, separati per nome 
 <tbody> 
 <tr> 
    <td colname="col1"> <p>Dominio </p> </td> 
-   <td colname="col2"> <p>I domini sono specifici per gli ID e-mail della base di utenti Analytics corrente. Un dominio può essere registrato da una sola organizzazione ed esclusivamente dagli amministratori di sistema. Per ulteriori informazioni, vedi <a href="https://helpx.adobe.com/it/enterprise/help/request-access-to-claimed-domain.html">Richiedere l’accesso a un dominio registrato</a>. </p> </td> 
+   <td colname="col2"> <p>I domini sono specifici per gli ID e-mail della base di utenti Analytics corrente. Un dominio può essere preso in carico da una sola organizzazione ed esclusivamente dagli amministratori di sistema. Per ulteriori informazioni, vedi <a href="https://helpx.adobe.com/it/enterprise/help/request-access-to-claimed-domain.html">Richiedere l’accesso a un dominio preso in carico</a>. </p> </td> 
 </tr> 
 <tr> 
-   <td colname="col1"> <p>Dominio registrato </p> </td> 
-   <td colname="col2"> <p>Se desideri eseguire la migrazione degli utenti come Enterprise ID o Federated ID, devi essere un amministratore di sistema e registrare un dominio disponibile tramite Adobe Admin Console prima di eseguire la migrazione degli utenti. Puoi trovare ulteriori informazioni <a href="https://helpx.adobe.com/it/enterprise/help/identity.html">qui</a>. </p> <p>Se non desideri registrare domini per Enterprise ID o Federated ID, salta questo passaggio ed esegui la migrazione degli utenti come Adobe ID. <a href="https://helpx.adobe.com/it/enterprise/help/identity.html">Qui</a> puoi trovare ulteriori informazioni sui tipi di ID. </p> </td> 
+   <td colname="col1"> <p>Dominio preso in carico </p> </td> 
+   <td colname="col2"> <p>Se desideri eseguire la migrazione degli utenti come Enterprise ID o Federated ID, devi essere un amministratore di sistema e registrare un dominio disponibile tramite Adobe Admin Console prima di eseguire la migrazione degli utenti. Puoi trovare ulteriori informazioni <a href="https://helpx.adobe.com/it/enterprise/help/identity.html">qui</a>. </p> <p>Se non desideri prendere in carico domini per Enterprise ID o Federated ID, salta questo passaggio ed esegui la migrazione degli utenti come Adobe ID. <a href="https://helpx.adobe.com/it/enterprise/help/identity.html">Qui</a> puoi trovare ulteriori informazioni sui tipi di ID. </p> </td> 
 </tr> 
 </tbody> 
 </table>

@@ -24,11 +24,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 399
+source-wordcount: '399'
 ht-degree: 0%
-
 ---
-
 # Caso di utilizzo: estrazione degli ID visitatore
 
 Data Warehouse fornisce una funzione che ti consente di estrarre un elenco di ID visitatore. Questi ID non sono ID cookie, ma ID acquisiti in una delle variabili di conversione. Anche se esistono altri modi per ottenere queste informazioni, l’esempio seguente è un collegamento per generare una richiesta Data Warehouse.
