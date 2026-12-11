@@ -22,10 +22,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: 8dce245353a4eb225fcfab4e10bbb48ff68d77af
 workflow-type: tm+mt
-source-wordcount: '1076'
-ht-degree: 39%
+source-wordcount: '1230'
+ht-degree: 34%
 ---
 # Operatori di confronto per i segmenti
 
@@ -49,6 +49,18 @@ Ad esempio, hai un nome di pagina denominato *My cool product*.
 
 * La regola del segmento **[!UICONTROL Page name]** **[!UICONTROL matches]** `* product` corrisponderà al nome della pagina indicato sopra.
 * Tuttavia, la regola **[!UICONTROL Page name]** **[!UICONTROL matches]** `My \* product` corrisponde solo al nome pagina *My* Product*.
+
+## Spazi nei valori dei segmenti {#spaces}
+
+{{release-limited-testing-section}}
+
+I segmenti trattano gli spazi come parte del valore inserito. Sono inclusi gli spazi all&#39;inizio, al centro o alla fine di un valore.
+
+* **Spazi all&#39;inizio o alla fine di un valore**: uno spazio all&#39;inizio o alla fine di un valore cambia ciò che il valore corrisponde. Si supponga, ad esempio, che la dimensione ID app includa i valori `MyApp 1.4.2` e `MyApp 2.21.0` e che si desideri escludere tutte le versioni 1:
+  * **[!UICONTROL App ID]** **[!UICONTROL does not contain]** ` 1.` (uno spazio seguito da `1.`) esclude `MyApp 1.4.2` ma mantiene `MyApp 2.21.0`.
+  * **[!UICONTROL App ID]** **[!UICONTROL does not contain]** `1.` (senza spazio) esclude entrambi i valori, perché `2.21.0` contiene anche `1.`.
+* **Spazi tra le parole**: l&#39;operatore **[!UICONTROL contains]** valuta l&#39;intero valore, compresi gli spazi tra le parole. Ad esempio, **[!UICONTROL Page Name]** **[!UICONTROL contains]** `post office` corrisponde a *Ore ufficio postale*, ma non *Pubblica un commento* o *Percorsi ufficio*. Per trovare elementi che contengono una o più parole, utilizzare **[!UICONTROL contains any of]**.
+* **Valori che contengono solo spazi**: un valore composto solo da spazi viene valutato come qualsiasi altro valore. Ad esempio, **[!UICONTROL Page Name]** **[!UICONTROL contains]** uno spazio singolo corrisponde a qualsiasi nome di pagina che contiene uno spazio.
 
 ## Operatori standard
 
@@ -98,6 +110,6 @@ Puoi creare segmenti in base a un numero specifico di elementi all’interno di 
 
 >[!BEGINSHADEBOX]
 
-Per un video demo, vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Conteggi dimensioni distinti](https://experienceleague.adobe.com/it/docs/analytics-learn/tutorials/components/segmentation/segmentation-on-distinct-dimension-counts){target="_blank"}.
+Per un video demo, vedi ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Conteggi dimensioni distinti](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/components/segmentation/segmentation-on-distinct-dimension-counts){target="_blank"}.
 
 >[!ENDSHADEBOX]
